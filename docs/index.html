@@ -1,0 +1,40 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>실전 면접 연습</title>
+<meta name="description" content="실전처럼 연습하는 3:1 모의면접 앱 모음. 취업 면접은 실모, 대학 입시 면접은 실대.">
+<style>
+:root{--bg:#F4F5FB;--ink:#141632;--muted:#5D6285;--card:#fff;--line:#E2E5F3;--acc:#FFC93C;color-scheme:light}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Pretendard","Noto Sans KR","Apple SD Gothic Neo",system-ui,sans-serif;word-break:keep-all;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0}
+main{max-width:640px;margin:0 auto;padding-block:48px 64px;display:flex;flex-direction:column;gap:28px}
+h1{margin:0;font-size:clamp(1.9rem,7vw,2.6rem);line-height:1.25;letter-spacing:-.04em;text-wrap:balance}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--acc) 62% 92%,transparent 92%)}
+.lead{margin:8px 0 0;color:var(--muted)}
+.list{display:flex;flex-direction:column;gap:14px}
+.app{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;color:inherit;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.app:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(20,22,50,.08)}
+.app:focus-visible{outline:3px solid var(--c);outline-offset:2px}
+.mk{width:64px;height:64px;border-radius:18px;background:var(--c);color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.25rem;letter-spacing:-.04em;box-shadow:inset 0 -5px 0 var(--cd)}
+.tx{display:flex;flex-direction:column;gap:2px;min-width:0}
+.tx b{font-size:1.08rem}
+.tx span{color:var(--muted);font-size:.9rem;line-height:1.5}
+.go{color:var(--c);font-weight:800;font-size:1.3rem}
+footer{color:var(--muted);font-size:.85rem;display:flex;flex-wrap:wrap;gap:6px 14px}
+footer a{color:inherit}
+@media (prefers-reduced-motion:reduce){.app{transition:none}}
+</style></head><body><main>
+<header><h1>면접은 <em>실전처럼</em><br>먼저 연습해 보세요</h1>
+<p class="lead">면접관 3명이 번갈아 묻고, 끝나면 질문별로 무엇을 고치면 좋을지 알려 드려요. 회원가입 없이 바로 쓸 수 있고, 답변은 내 기기에만 저장돼요.</p></header>
+<nav class="list" aria-label="앱">
+<a class="app" href="sildae/" style="--c:#6C3CE9;--cd:#36148F;--t:#EEE7FF">
+  <span class="mk" aria-hidden="true">실대</span>
+  <span class="tx"><b>실대 · 실전 대입 면접</b><span>대학 입시 면접을 실전처럼 연습하는 3:1 모의면접. 입학사정관과 교수님 면접관이 묻고, 끝나면 질문별 리포트를 드려요.</span></span>
+  <span class="go" aria-hidden="true">→</span></a>
+<a class="app" href="silmo/" style="--c:#1747F5;--cd:#071E86;--t:#E6ECFF">
+  <span class="mk" aria-hidden="true">실모</span>
+  <span class="tx"><b>실모 · 실제 모의면접</b><span>실전처럼 연습하는 3:1 모의면접. 면접관 3명이 묻고, 끝나면 질문별 리포트를 드려요.</span></span>
+  <span class="go" aria-hidden="true">→</span></a>
+</nav>
+<footer><a href="sildae/privacy.html">실대 개인정보처리방침</a><a href="silmo/privacy.html">실모 개인정보처리방침</a></footer>
+</main></body></html>
